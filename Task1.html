@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .card{
+            /* border: 4px solid #ccc; */
+            box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.2);
+            text-align: center;
+            padding: 10px;
+            width: 270px;
+            height: 500px;
+            /* display: flex; */
+            /* justify-content: center; */
+            /* align-items: center; */
+
+        }
+        #cardContainer {
+            /* height: 100vh; */
+            display: flex;
+            justify-content: space-evenly;
+            /* place-items: center; */
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TASK</title>
+    <script src="https://unpkg.com/react@17/umd/react.development.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@17/umd/react-dom.development.js" crossorigin></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+</head>
+<body>
+    <div id="root"></div>
+    <script type="text/babel">
+        let card=(
+            <div class="card">
+                
+            <img src="https://media.licdn.com/dms/image/v2/D5603AQHvKcCLzz3mSg/profile-displayphoto-shrink_400_400/B56ZeJGw5AH8Ak-/0/1750351942652?e=1772668800&v=beta&t=gFa8JKE1RyJVxmlKiDEQQ-XCMLBImHr78-91CvRDjIA"
+            alt="" 
+            width="100%"
+            height="300"
+            />
+
+            <h2>CHANDU</h2>
+            <p>Software Engineer</p>
+            <button>Contact</button>
+            
+            </div>
+
+        
+            
+        );
+        let container=(
+            <div id="cardContainer">
+                {card}
+                {card}
+                {card}
+            </div>
+        );
+        ReactDOM.render(container, document.getElementById("root"));
+
+    </script>
+
+    
+</body>
+</html>
